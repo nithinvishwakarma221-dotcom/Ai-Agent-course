@@ -1,0 +1,4797 @@
+Disease: Common cold
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Influenza (flu)
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: COVID-19
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Acute bronchitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pneumonia
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Asthma
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chronic obstructive pulmonary disease (COPD)
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chronic bronchitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Emphysema
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Tuberculosis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Whooping cough (pertussis)
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Sinusitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Allergic rhinitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pharyngitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Tonsillitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Laryngitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Croup
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bronchiolitis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Sleep apnea
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pulmonary fibrosis
+
+Category: Respiratory
+
+Symptoms:
+Cough, congestion, sore throat, fever, or breathlessness; exact symptoms depend on the condition.
+
+Causes and Risk Factors:
+Often viral or bacterial infection, allergy, smoke exposure, or chronic airway inflammation.
+
+General Remedies or Treatment:
+Care depends on the cause; rest, fluids, and symptom relief may help some mild illnesses. Clinician assessment may be needed; antibiotics only help selected bacterial infections.
+
+Precautions:
+Avoid smoke and known triggers, practice hand hygiene, keep recommended vaccinations current, and seek review for persistent or worsening symptoms.
+
+Emergency Warning Signs:
+Severe breathing difficulty, blue lips, confusion, chest pain, or rapidly worsening breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dengue fever
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Malaria
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chikungunya
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Typhoid fever
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cholera
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hepatitis A
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hepatitis B
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hepatitis C
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: HIV infection
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Measles
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Mumps
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Rubella
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chickenpox
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Shingles
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Polio
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Rabies
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Leptospirosis
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Japanese encephalitis
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease:  kala-azar (visceral leishmaniasis)
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hookworm infection
+
+Category: Infectious
+
+Symptoms:
+Fever, fatigue, body aches, and sometimes rash, cough, vomiting, or diarrhea depending on the infection.
+
+Causes and Risk Factors:
+Infection by a virus, bacterium, fungus, or parasite; spread may occur through droplets, contaminated food or water, contact, or vectors.
+
+General Remedies or Treatment:
+Treatment is organism-specific; fluids and rest may support recovery. Antimicrobials are appropriate only for certain infections and require clinical guidance.
+
+Precautions:
+Handwashing, safe food and water, vaccination where available, vector protection, and avoiding close contact while infectious.
+
+Emergency Warning Signs:
+Confusion, difficulty breathing, fainting, severe dehydration, stiff neck with fever, or signs of sepsis.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Acid reflux (GERD)
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Peptic ulcer disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Gastritis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Gastroenteritis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Irritable bowel syndrome (IBS)
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Inflammatory bowel disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Crohn's disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Ulcerative colitis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Celiac disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Lactose intolerance
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Gallstones
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cholecystitis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pancreatitis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Appendicitis
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hemorrhoids
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Anal fissure
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Constipation
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chronic diarrhea
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Diverticular disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Fatty liver disease
+
+Category: Gastrointestinal
+
+Symptoms:
+Abdominal pain, nausea, vomiting, diarrhea, constipation, bloating, or changes in appetite or stool.
+
+Causes and Risk Factors:
+Possible infection, food intolerance, inflammation, medication effects, altered gut movement, or structural disease.
+
+General Remedies or Treatment:
+Treatment depends on the diagnosis. Oral rehydration can help fluid loss; dietary changes or medicines should be chosen for the specific cause.
+
+Precautions:
+Use safe food and water practices, maintain hydration, avoid personal food triggers, and seek assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Blood in vomit or stool, severe or rigid abdomen, persistent vomiting, fainting, or severe dehydration.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hypertension
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Coronary artery disease
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Heart attack (myocardial infarction)
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Heart failure
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Atrial fibrillation
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Arrhythmia
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Stroke
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Transient ischemic attack
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Peripheral artery disease
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Deep vein thrombosis
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pulmonary embolism
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Varicose veins
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Rheumatic heart disease
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cardiomyopathy
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Heart valve disease
+
+Category: Cardiovascular
+
+Symptoms:
+May include chest discomfort, breathlessness, palpitations, dizziness, leg swelling, or reduced exercise tolerance; some conditions have no symptoms.
+
+Causes and Risk Factors:
+May involve high blood pressure, atherosclerosis, abnormal heart rhythm, inherited factors, diabetes, smoking, or other medical conditions.
+
+General Remedies or Treatment:
+Management is condition-specific and may include prescribed medicines, procedures, cardiac rehabilitation, and risk-factor management.
+
+Precautions:
+Do not smoke, follow a heart-healthy lifestyle, monitor blood pressure when advised, and attend scheduled medical reviews.
+
+Emergency Warning Signs:
+New chest pressure, severe breathlessness, collapse, fainting, or sudden weakness or speech difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Type 1 diabetes
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Type 2 diabetes
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Prediabetes
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hypothyroidism
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hyperthyroidism
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Goiter
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hashimoto's thyroiditis
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Graves' disease
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Polycystic ovary syndrome (PCOS)
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cushing syndrome
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Addison's disease
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Diabetes insipidus
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hyperparathyroidism
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hypoparathyroidism
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Growth hormone deficiency
+
+Category: Endocrine
+
+Symptoms:
+Can include changes in weight, thirst, urination, appetite, energy, temperature tolerance, or mood.
+
+Causes and Risk Factors:
+Hormone imbalance, autoimmune disease, genetic factors, gland disorders, or medication effects.
+
+General Remedies or Treatment:
+Treatment depends on hormone tests and the underlying cause; prescribed hormone replacement or other medicines may be required.
+
+Precautions:
+Follow the monitoring plan, take prescribed treatment as directed, and do not start or stop hormone medicines without clinical advice.
+
+Emergency Warning Signs:
+Confusion, loss of consciousness, severe weakness, repeated vomiting, or extreme thirst with rapid/deep breathing.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Migraine
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Tension-type headache
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Epilepsy
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Parkinson's disease
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Alzheimer's disease
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dementia
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Multiple sclerosis
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Meningitis
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Encephalitis
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Peripheral neuropathy
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bell's palsy
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Trigeminal neuralgia
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cluster headache
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Restless legs syndrome
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Huntington's disease
+
+Category: Neurological
+
+Symptoms:
+May include headache, weakness, numbness, tremor, seizures, dizziness, memory changes, or problems with balance or speech.
+
+Causes and Risk Factors:
+Possible vascular, infectious, inflammatory, degenerative, genetic, traumatic, or metabolic causes.
+
+General Remedies or Treatment:
+Treatment varies widely and may include urgent hospital care, medicines, rehabilitation, or specialist follow-up.
+
+Precautions:
+Manage relevant risk factors, prevent head injury, take prescribed medicines consistently, and seek assessment for new neurological symptoms.
+
+Emergency Warning Signs:
+Sudden face or limb weakness, speech or vision loss, a first seizure, sudden worst-ever headache, or reduced consciousness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Acne
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Eczema (atopic dermatitis)
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Psoriasis
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Fungal skin infection (tinea)
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Ringworm
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Scabies
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Impetigo
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cellulitis
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Urticaria (hives)
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Contact dermatitis
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Rosacea
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Vitiligo
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Melasma
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Warts
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cold sores
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Boils
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dandruff
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Alopecia areata
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pressure ulcers
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Herpes simplex infection
+
+Category: Skin
+
+Symptoms:
+Rash, itching, redness, scaling, blisters, swelling, pain, or changes in skin colour or texture.
+
+Causes and Risk Factors:
+Possible infection, allergy, immune inflammation, genetic tendency, irritation, or sun exposure.
+
+General Remedies or Treatment:
+Treatment depends on the cause; gentle skin care and avoiding triggers may help. Specific creams or medicines should be selected after assessment.
+
+Precautions:
+Avoid known irritants, do not share personal items, use sun protection, and seek review for spreading or non-healing lesions.
+
+Emergency Warning Signs:
+Rapidly spreading painful redness, fever with a rash, facial or tongue swelling, or a rash with breathing difficulty.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Osteoarthritis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Rheumatoid arthritis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Gout
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Osteoporosis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Low back pain
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Sciatica
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cervical spondylosis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Ankylosing spondylitis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Fibromyalgia
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Tendinitis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bursitis
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Carpal tunnel syndrome
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Frozen shoulder
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Sprain
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Muscle strain
+
+Category: Musculoskeletal
+
+Symptoms:
+Joint, muscle, or back pain; stiffness; swelling; tenderness; or reduced movement.
+
+Causes and Risk Factors:
+May result from strain, injury, wear-and-tear, autoimmune inflammation, infection, or metabolic conditions.
+
+General Remedies or Treatment:
+Management may include activity modification, physiotherapy, suitable pain relief, and condition-specific treatment after assessment.
+
+Precautions:
+Use safe lifting and ergonomics, build activity gradually, prevent injuries, and seek review for persistent pain or swelling.
+
+Emergency Warning Signs:
+A hot swollen joint with fever, major injury, new limb weakness, or back pain with bladder/bowel changes or saddle numbness.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Urinary tract infection (UTI)
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Kidney infection (pyelonephritis)
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Kidney stones
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Chronic kidney disease
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Acute kidney injury
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Glomerulonephritis
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Nephrotic syndrome
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Urinary incontinence
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Benign prostatic hyperplasia
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Prostatitis
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Overactive bladder
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Polycystic kidney disease
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Interstitial cystitis
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bladder stones
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Urethritis
+
+Category: Urinary
+
+Symptoms:
+Pain or burning during urination, frequent or urgent urination, blood in urine, lower abdominal pain, or flank pain.
+
+Causes and Risk Factors:
+Possible infection, stones, obstruction, prostate or bladder conditions, or metabolic disease.
+
+General Remedies or Treatment:
+Treatment depends on testing and cause; bacterial infections may require prescribed antibiotics, while stones or obstruction need specific care.
+
+Precautions:
+Maintain appropriate hydration, do not delay assessment of urinary symptoms, and avoid using leftover antibiotics.
+
+Emergency Warning Signs:
+Fever with flank pain, inability to pass urine, visible blood with clots, severe pain, or confusion.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Major depressive disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Generalized anxiety disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Panic disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bipolar disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Schizophrenia
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Obsessive-compulsive disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Post-traumatic stress disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Social anxiety disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Eating disorders
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Insomnia
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Substance use disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Attention-deficit/hyperactivity disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Autism spectrum disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dissociative disorders
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Adjustment disorder
+
+Category: Mental
+
+Symptoms:
+May include persistent changes in mood, worry, sleep, concentration, motivation, appetite, or daily functioning.
+
+Causes and Risk Factors:
+Often multifactorial, involving biological, psychological, social, genetic, and environmental influences.
+
+General Remedies or Treatment:
+Evidence-based care may include psychotherapy, social support, lifestyle measures, and sometimes prescribed medication.
+
+Precautions:
+Seek support early, maintain routines where possible, avoid self-medicating with alcohol or drugs, and follow a care plan.
+
+Emergency Warning Signs:
+Immediate risk of self-harm or harm to others, inability to stay safe, or severe confusion or loss of contact with reality.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Conjunctivitis
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Cataract
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Glaucoma
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Age-related macular degeneration
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Diabetic retinopathy
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dry eye disease
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Uveitis
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Otitis media
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Otitis externa
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hearing loss
+
+Category: Eye Ear
+
+Symptoms:
+May include pain, redness, discharge, itching, blurred vision, hearing change, ringing, or dizziness.
+
+Causes and Risk Factors:
+Possible infection, inflammation, allergy, injury, age-related change, or nerve-related causes.
+
+General Remedies or Treatment:
+Treatment depends on the affected structure and cause; avoid putting unprescribed drops or objects into the eye or ear.
+
+Precautions:
+Use eye and hearing protection, avoid sharing towels or eye products, and arrange assessment for persistent symptoms.
+
+Emergency Warning Signs:
+Sudden vision loss, severe eye pain, chemical eye exposure, sudden hearing loss, or severe dizziness with neurological symptoms.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Iron-deficiency anemia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Vitamin B12 deficiency anemia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Sickle cell disease
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Thalassemia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Aplastic anemia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Hemophilia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease:  von Willebrand disease
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Thrombocytopenia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Leukemia
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Lymphoma
+
+Category: Blood
+
+Symptoms:
+May include fatigue, pallor, breathlessness, bruising, bleeding, recurrent infections, or swollen lymph nodes.
+
+Causes and Risk Factors:
+Possible nutritional deficiency, inherited blood disorder, immune process, medication effect, infection, or bone-marrow disease.
+
+General Remedies or Treatment:
+Treatment requires blood tests and diagnosis; it may involve supplements, prescribed medicines, transfusion, or specialist care.
+
+Precautions:
+Do not take iron or other supplements without confirming need; attend recommended blood-test follow-up.
+
+Emergency Warning Signs:
+Uncontrolled bleeding, chest pain, severe breathlessness, fainting, or fever during known severe immune suppression.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Endometriosis
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Uterine fibroids
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Pelvic inflammatory disease
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Bacterial vaginosis
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Vulvovaginal candidiasis
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Ectopic pregnancy
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Preeclampsia
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Gestational diabetes
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Dysmenorrhea
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
+
+---
+
+Disease: Erectile dysfunction
+
+Category: Reproductive
+
+Symptoms:
+May include pelvic or genital pain, abnormal bleeding or discharge, menstrual changes, urinary symptoms, or fertility concerns.
+
+Causes and Risk Factors:
+Possible infection, hormonal changes, structural conditions, pregnancy-related causes, or other reproductive-system disorders.
+
+General Remedies or Treatment:
+Treatment is diagnosis-specific and may include prescribed medicines, procedures, or specialist care.
+
+Precautions:
+Use safer-sex practices, attend recommended screening, and seek prompt assessment for pregnancy-related pain or bleeding.
+
+Emergency Warning Signs:
+Severe pelvic pain, heavy bleeding with faintness, pregnancy with pain or bleeding, or fever with severe pelvic pain.
+
+Medical Safety Note:
+Educational reference only. Symptoms overlap across diseases; this row is not a diagnosis or an individualized treatment plan. Confirm with a qualified healthcare professional.
